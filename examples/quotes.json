@@ -1,0 +1,66 @@
+{
+  "quotes": [
+    {
+      "cargo_accepted": true,
+      "currency": "USD",
+      "free_days_demurrage": 14,
+      "free_days_detention": 14,
+      "line": "Alpha Shipping",
+      "local_charges": 200,
+      "ocean_freight": 1200,
+      "seal_charge": 25,
+      "surcharges": {
+        "EFS": 150,
+        "EPR": 50
+      },
+      "transit_time_days": 28,
+      "validity_date": "2026-01-31"
+    },
+    {
+      "cargo_accepted": true,
+      "currency": "USD",
+      "free_days_demurrage": 10,
+      "free_days_detention": 10,
+      "line": "Bravo Lines",
+      "local_charges": 180,
+      "ocean_freight": 1100,
+      "seal_charge": 20,
+      "surcharges": {
+        "CAF": 80,
+        "EBS": 200
+      },
+      "transit_time_days": 32,
+      "validity_date": "2026-01-20"
+    },
+    {
+      "cargo_accepted": true,
+      "currency": "USD",
+      "free_days_demurrage": 7,
+      "free_days_detention": 7,
+      "line": "Charlie Ocean",
+      "local_charges": 150,
+      "ocean_freight": 900,
+      "seal_charge": 15,
+      "surcharges": {
+        "EFS": 100
+      },
+      "transit_time_days": 30,
+      "validity_date": "2026-01-10"
+    },
+    {
+      "cargo_accepted": false,
+      "currency": "USD",
+      "free_days_demurrage": 14,
+      "free_days_detention": 7,
+      "line": "Delta Lines",
+      "local_charges": 170,
+      "ocean_freight": 1000,
+      "seal_charge": 20,
+      "surcharges": {
+        "EPR": 40
+      },
+      "transit_time_days": 25,
+      "validity_date": "2026-02-15"
+    }
+  ]
+}
